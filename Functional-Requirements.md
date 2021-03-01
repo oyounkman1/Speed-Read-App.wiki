@@ -6,4 +6,6 @@
 |2| User should be able to upload documents for app to read | High | None |  
 |3| App reads documents one word at a time | High | None |  
 |4| App has adjustable speed for words | Low | Can Implement later |  
-|5| App is able to rewind multiple words at a time | Medium | None |  
+|5| App is able to rewind or skip multiple words at a time | Medium | None |  
+|6| App can be paused at any time | Medium | None |
+|7| App displays multiple lines at a time | Low | None |
