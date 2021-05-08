@@ -8,6 +8,6 @@
 [Login-sequence](https://github.com/oyounkman1/Speed-Read-App/wiki/Login-sequence-diagram)  
 [Upload Document Diagram](https://github.com/oyounkman1/Speed-Read-App/wiki/User-Upload-Document-Diagram)  
 [Choose Document Diagram](https://github.com/oyounkman1/Speed-Read-App/wiki/Choose-Document-Diagram)  
-[Share Document Diagram]
+[Share Document Diagram](https://github.com/oyounkman1/Speed-Read-App/wiki/Share-Document-Diagram)  
 [Remove Document Diagram]
 [Delete Account Diagram]
