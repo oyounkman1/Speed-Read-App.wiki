@@ -10,4 +10,3 @@
 [Choose Document Diagram](https://github.com/oyounkman1/Speed-Read-App/wiki/Choose-Document-Diagram)  
 [Share Document Diagram](https://github.com/oyounkman1/Speed-Read-App/wiki/Share-Document-Diagram)  
 [Remove Document Diagram](https://github.com/oyounkman1/Speed-Read-App/wiki/Remove-Document-Diagram)  
-[Delete Account Diagram]
