@@ -9,4 +9,5 @@
 |5| App is able to rewind or skip multiple words at a time | Medium | None |  
 |6| App can be paused at any time | Medium | None |
 |7| App displays multiple lines at a time | Low | None |
-|8| App is available for download in play & apple store | Medium| None |
+|8| App is available for download in play & apple store | Medium | None |
+|9| User can log in with their desired credentials | Medium | Extends #1 |
