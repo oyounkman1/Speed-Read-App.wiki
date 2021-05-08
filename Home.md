@@ -3,5 +3,5 @@
 [Functional Requirements](https://github.com/oyounkman1/Speed-Read-App/wiki/Functional-Requirements)   
 [Non-functional Requirements](https://github.com/oyounkman1/Speed-Read-App/wiki/Non-functional-Requirements)  
 [Use-Case Diagram](https://github.com/oyounkman1/Speed-Read-App/wiki/Use-Case-Diagram)  
-[Use-Case Diagram Revision 1](https://github.com/oyounkman1/Speed-Read-App/wiki/Use-case-Diagram-Revision-1)
+[Use-Case Diagram Revision 1](https://github.com/oyounkman1/Speed-Read-App/wiki/Use-case-Diagram-Revision-1)  
 [Final-Use-case-diagram](https://github.com/oyounkman1/Speed-Read-App/wiki/Final-Use-case-diagram)
