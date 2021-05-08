@@ -5,4 +5,4 @@
 [Use-Case Diagram](https://github.com/oyounkman1/Speed-Read-App/wiki/Use-Case-Diagram)  
 [Use-Case Diagram Revision 1](https://github.com/oyounkman1/Speed-Read-App/wiki/Use-case-Diagram-Revision-1)  
 [Final-Use-case-diagram](https://github.com/oyounkman1/Speed-Read-App/wiki/Final-Use-case-diagram)  
-[Registration-sequence](https://github.com/oyounkman1/Speed-Read-App/wiki/Registration-sequence)
+[Login-sequence](https://github.com/oyounkman1/Speed-Read-App/wiki/Login-sequence)
