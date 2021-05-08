@@ -6,4 +6,8 @@
 [Final-Use-case-diagram](https://github.com/oyounkman1/Speed-Read-App/wiki/Final-Use-case-diagram)  
 [Registration sequence](https://github.com/oyounkman1/Speed-Read-App/wiki/Registration-sequence-diagram)  
 [Login-sequence](https://github.com/oyounkman1/Speed-Read-App/wiki/Login-sequence-diagram)  
-[User Upload Document Diagram](https://github.com/oyounkman1/Speed-Read-App/wiki/User-Upload-Document-Diagram)  
+[Upload Document Diagram](https://github.com/oyounkman1/Speed-Read-App/wiki/User-Upload-Document-Diagram)  
+[Choose Document Diagram]
+[Share Document Diagram]
+[Remove Document Diagram]
+[Delete Account Diagram]
